@@ -4,7 +4,7 @@ author: "Darby Bailey McDonough"
 orcid: "0000-0003-4072-6191"
 affiliation: "Pip Projects, Inc. · Digital Sidewalk Lab · Independent Researcher"
 doi: "10.5281/zenodo.24485654"
-date: "13 September 2026 · Certificate-only manuscript, version 1.2"
+date: "13 September 2026 · Certificate-only manuscript, version 1.2 (corrected file, November 2026)"
 lang: en-US
 ---
 
@@ -14,7 +14,7 @@ We construct an explicit infinite subset of the positive integers containing no 
 
 **Keywords:** arithmetic progression; reciprocal sum; digit-restricted set; finite automaton; computer-assisted proof; exact arithmetic; combinatorial optimization.
 
-**Mathematical and publication status.** The main result combines written arguments with explicitly identified finite computations. It has not been formalized in a proof assistant or independently peer reviewed. This certificate-only edition is prepared for public deposit; the repository identifier for this deposit is DOI 10.5281/zenodo.24485654. Discovery software and search records are withheld. Historical numerical claims outside the standalone acceptance path are labeled as such. No claim of publication priority or of a current public numerical record is made.
+**Mathematical and publication status.** The main result combines written arguments with explicitly identified finite computations. It has not been formalized in a proof assistant or independently peer reviewed. This certificate-only edition is published on Zenodo under DOI 10.5281/zenodo.24485654, and its verification code is published at https://github.com/darbybailey/f4-lower-bound. Discovery software and search records are withheld. Historical numerical claims outside the standalone acceptance path are labeled as such. No claim of publication priority or of a current public numerical record is made.
 
 # 1. Introduction and scope
 
@@ -1240,7 +1240,7 @@ The long rational numerators and denominators in `witness/weight_certificate.jso
 
 ## F.1. Public certificate and retained internal identifiers
 
-The sole supplementary artifact designated for public deposit is [F4-Certificate-Only-Standalone.zip](F4-Certificate-Only-Standalone.zip) [C1], certificate version `standalone-1`. The relative link refers to the accompanying file, not an established public repository. Its full checksum is given in Appendix E. The repository DOI for this deposit is 10.5281/zenodo.24485654. No sandbox link is presented as a permanent scholarly identifier.
+The sole supplementary artifact designated for public deposit is [F4-Certificate-Only-Standalone.zip](F4-Certificate-Only-Standalone.zip) [C1], certificate version `standalone-1`. The relative link refers to the accompanying file on the Zenodo record. Its full checksum is given in Appendix E. The DOI for this deposit is 10.5281/zenodo.24485654. The verification code is also published in the GitHub repository https://github.com/darbybailey/f4-lower-bound, whose `certificate/` directory is the unpacked contents of C1, byte for byte. No sandbox link is presented as a permanent scholarly identifier.
 
 **Availability statement.** The explicit construction, its digit automaton, exact rational certificate, and standalone verification software are provided in the certificate-only supplement. The supplement recomputes the main lower bound and the comparison with the supplied predecessor without access to the proprietary discovery engine. Optimization and screening routines, proposal generators, and search records are not distributed. Historical numerical exclusions not replayed by the supplement are identified as such and are not used in the main proof.
 
@@ -1295,7 +1295,11 @@ Darby Bailey McDonough supplied the research direction, hypotheses, construction
 
 The author-side replay is cited through V1, and the secondary checks through V2. A conversation’s report of an additional run is not counted as another archived execution without its underlying record.
 
-No institutional affiliation, funding attribution, license, or independent peer-review endorsement is inferred. Funding, conflicts of interest, rights, and submission declarations require the author’s confirmation. The public license is not selected or granted by this editorial revision; C1’s README expressly leaves that decision open. The certificate and manuscript intentionally disclose the successful mathematical construction and its verification methods, but not the discovery engine. No claim that verification software lacks intellectual property value follows from its role. No DOI registration, repository publication, or forum posting was performed in preparing this edition.
+The author’s affiliation is as printed on page 1: Pip Projects, Inc. · Digital Sidewalk Lab · Independent Researcher. No funding attribution or independent peer-review endorsement is claimed.
+
+**License.** This manuscript is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The verification code in `F4-Certificate-Only-Standalone.zip` [C1] and in the GitHub repository https://github.com/darbybailey/f4-lower-bound is licensed under the MIT License. C1’s `README.md` and `PROVENANCE.json` state that no license is selected; those lines were written before deposit and are superseded by this statement. C1 itself is left unchanged so that its published checksum remains valid.
+
+The certificate and manuscript intentionally disclose the successful mathematical construction and its verification methods, but not the discovery engine. No claim that verification software lacks intellectual property value follows from its role. This edition is published on Zenodo under DOI 10.5281/zenodo.24485654, and its verification code at https://github.com/darbybailey/f4-lower-bound.
 
 # References {.unnumbered}
 

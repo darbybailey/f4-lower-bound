@@ -10,7 +10,7 @@ The directory `certificate/` is the unmodified tree unpacked verbatim from `F4-C
 
 The 35-page paper PDF and the standalone certificate ZIP are published on Zenodo and are not stored in this repository. Download them directly:
 
-- Paper PDF (35 pp): [F4_Bound_Certificate_Paper.pdf](https://zenodo.org/records/24485654/files/F4_Bound_Certificate_Paper.pdf?download=1) (SHA-256 `35065222b489c561e14c7b0405eaf161f3549c498677f26e94c8c51fac1fd964`)
+- Paper PDF (35 pp): [F4_Bound_Certificate_Paper.pdf](https://zenodo.org/records/24485654/files/F4_Bound_Certificate_Paper.pdf?download=1) (SHA-256 `778a8299c91fe6a45ad3806e246ac44644137cef760a3fdb410b4ba8f2091a8b`; corrected file, November 2026, replacing the first upload with SHA-256 `35065222b489c561e14c7b0405eaf161f3549c498677f26e94c8c51fac1fd964`)
 - Standalone ZIP: [F4-Certificate-Only-Standalone.zip](https://zenodo.org/records/24485654/files/F4-Certificate-Only-Standalone.zip?download=1) (SHA-256 `b65f3e02b96156de3053709b6c018b87d06996902fb71f06e51b8c5ffcdd8e9a`)
 
 **Code: MIT License. Paper: CC BY 4.0.** Discovery software and search records are withheld. This repository contains only the mathematical witness and its verification software.
@@ -140,8 +140,15 @@ this repository.
 
 ## License and Citation
 
-Code: MIT License — see `LICENSE`.  
-Paper: CC BY 4.0.
+Code: MIT License — see `LICENSE`. This covers the verification code in
+`certificate/` and in `F4-Certificate-Only-Standalone.zip`.  
+Paper: CC BY 4.0 (stated in Appendix F.3 of the paper).
+
+`certificate/README.md` and `certificate/PROVENANCE.json` (the same files inside
+the ZIP) say that no license is selected. Those lines were written before
+deposit and are superseded by the statement above. The files are left unchanged
+so that the ZIP and `certificate/MANIFEST.sha256.json` keep their published
+checksums.
 
 To cite: see `CITATION.cff`.
 

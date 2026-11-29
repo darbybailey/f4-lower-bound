@@ -5,7 +5,7 @@ authors:
   - family-names: "McDonough"
     given-names: "Darby Bailey"
     orcid: "https://orcid.org/0000-0003-4072-6191"
-    affiliation: "Pip Projects, Inc. / Digital Sidewalk Lab"
+    affiliation: "Pip Projects, Inc. · Digital Sidewalk Lab · Independent Researcher"
 title: "F4 > 4.4416832003: Recurrent Digit Grammars and Certified Reciprocal Sums"
 version: "1.2"
 date-released: "2026-09-13"
@@ -40,7 +40,7 @@ preferred-citation:
     - family-names: "McDonough"
       given-names: "Darby Bailey"
       orcid: "https://orcid.org/0000-0003-4072-6191"
-      affiliation: "Pip Projects, Inc. / Digital Sidewalk Lab"
+      affiliation: "Pip Projects, Inc. · Digital Sidewalk Lab · Independent Researcher"
   title: "F4 > 4.4416832003: Recurrent Digit Grammars and Certified Reciprocal Sums"
   year: 2026
   doi: "10.5281/zenodo.24485654"
